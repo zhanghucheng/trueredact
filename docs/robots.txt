@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://redact.meloza.app/sitemap.xml
